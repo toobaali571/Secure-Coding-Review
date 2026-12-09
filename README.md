@@ -36,12 +36,7 @@ Open `http://127.0.0.1:5002`.
 3. Review the remediation guidance in the report and compare the vulnerable and secure samples.
 
 Uploaded code is written to a temporary file and scanned; it is not executed by this application. The upload is limited to 1 MB. Do not upload confidential code or secrets.
-## Screenshots
-
-### Screenshot 1
-![Screenshot 1](screenshots/screenshot1.png)
-
-### Screenshot 2
+### Screenshot 
 ![Screenshot 2](screenshots/screenshot2.png)
 ## Important
 This is an educational secure-code-review tool, not a complete SAST product. Bandit may produce false positives or miss issues. Manual review and testing remain necessary. The vulnerable sample is deliberately unsafe and must not be deployed.
